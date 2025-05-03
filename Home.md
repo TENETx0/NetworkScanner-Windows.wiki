@@ -1,4 +1,4 @@
-# 🛡️ Simple Windows Network Scanner
+# 🛡️ Simple Windows Network Scanner by Tenetx01
 
 A powerful C#-based Windows Forms application for deep network scanning, port mapping, cryptographic analysis, IoT detection, and more — wrapped in a modern GUI for professional use.
 
@@ -19,9 +19,8 @@ A powerful C#-based Windows Forms application for deep network scanning, port ma
 
 ## 🧑‍💻 Usage Instructions
 
-1. 🔧 **Build Requirements**:
-   - Visual Studio 2019 or higher
-   - .NET Framework 4.7.2+
+1. 🔧 **Download the MSI/.exe File to install The application on windows**:
+   - Install the application on windows
    - Windows OS
 
 2. 📥 **Input Format**:
@@ -37,8 +36,13 @@ A powerful C#-based Windows Forms application for deep network scanning, port ma
    - Click **Save** to export an HTML version of the scan log.
 
 5. 🔗 **About**:
-   - Link label redirects to [Nmap](https://nmap.org/) for deeper learning.
+   - Link label redirects to https://github.com/TENETx0/NetworkScanner-Windows/wiki for deeper learning.
+     
+6. 🗑️ **Uninstall**:
+   - You'll find "Installer NetworkScanner" in your Programs,By uninstalling You can uninstall the application completely from the System
+  <img width="704" alt="uninstall" src="https://github.com/user-attachments/assets/325a3d5f-d0b3-49eb-9597-032f97ab038e" />
 
+   
 ---
 
 
@@ -49,8 +53,9 @@ A powerful C#-based Windows Forms application for deep network scanning, port ma
 
 ## 📷 Screenshots 
  
-<img width="572" alt="Screenshot 2025-05-03 025306" src="https://github.com/user-attachments/assets/26ada6e9-f769-41e9-a083-ae99a4da826a" />
-<img width="572" alt="Screenshot 2025-05-03 025355" src="https://github.com/user-attachments/assets/8b85c582-9bce-49b5-90a8-82942e68ead2" />
+<img width="572" alt="Screenshot 2025-05-03 025306" src="https://github.com/user-attachments/assets/60cc74e8-d0b3-46da-a722-44842b763429" />
+
+<img width="572" alt="Screenshot 2025-05-03 025355" src="https://github.com/user-attachments/assets/2dd0936e-4245-454d-9967-2ed6e1c38a97" />
 
 
 ---
